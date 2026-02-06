@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+       let pilihan = prompt("pilih bangun datar : \n 1. lingkaran \n 2.segitiga \n 3.persegi");
+
+       /*pilihan 1 lingkaran*/
+       if (pilihan == "1"){
+         let pilihan = prompt("pilih yang akan di hitung : \n 1. luas \n 2. keliling");
+         if (pilihan == "1"){
+            let r = prompt("masukan Jari-jari");
+            let luas = 3.14 * r * r;
+            document.write("Luas lingkaran adalah: " + luas);
+         }
+         if (pilihan == "2"){
+            let r = prompt("masukan jari-jari");
+            let keliling = 2 * 3.14 * r
+            document.write("keliling lingkaran adalah: " + keliling);
+         }
+
+       
+       }
+
+         /*pilihan 2 segitiga*/
+        else if (pilihan == "2"){
+        let pilihan = prompt ("pilih yang akan di hitung : \n 1. luas \n 2. keliling");
+         if (pilihan == "1"){
+            let a = prompt("masukan Alas");
+            let t = prompt("masukan tinggi");
+            let luas = 0.5 * a * t;
+            document.write("Luas segitiga adalah: " + luas);
+         }
+
+         if (pilihan == "2"){
+            let a = prompt("masukan sisi 1");
+            let b = prompt ("masukan sisi 2");
+            let c = prompt ("masukan sisi 3");
+            let keliling = a + b + c;
+            document.write("keliling :" + keliling);
+         }
+       }
+       
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>
